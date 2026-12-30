@@ -20,3 +20,5 @@ pages: `tools/clips/` for the band, and the data folder of each post.
 2. In narry, run `nim r tools/media.nim`. It writes the list of these files, `docs/data/media.json`, which narry's pages read.
 
 A film that a dated post shows is not replaced: a new version gets a new name, so the post keeps the film of its day.
+
+narry's checks ask GitHub Pages for every file of that list, so push here first and wait a minute before you open the pull request there.
