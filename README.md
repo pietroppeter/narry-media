@@ -1,0 +1,22 @@
+# narry-media
+
+The films, the GIFs and some pictures of [narry](https://github.com/pietroppeter/narry), an array library for Nim. The pages of
+[its site](https://pietroppeter.github.io/narry/) show them from here.
+
+They are in a repository of their own because whoever installs narry with nimble downloads narry's whole repository. Films hardly
+compress, and git keeps every version of them.
+
+| Folder | What is in it | Shown on |
+|---|---|---|
+| `band/` | the short films of the moving squares at the top of the home page | [the home page](https://pietroppeter.github.io/narry/) |
+| `telling_the_forum/` | films, GIFs and screenshots for the announcement on the Nim forum | [Telling the Nim forum](https://pietroppeter.github.io/narry/devlog/telling-the-forum/) |
+
+A file is at `https://pietroppeter.github.io/narry-media/<folder>/<file>`. The programs that made the films are in narry, beside the
+pages: `tools/clips/` for the band, and the data folder of each post.
+
+## To add a film
+
+1. Put it in the folder named after the post's notebook, such as `telling_the_forum/`, as small as it can be, and push to `main`.
+2. In narry, run `nim r tools/media.nim`. It writes the list of these files, `docs/data/media.json`, which narry's pages read.
+
+A film that a dated post shows is not replaced: a new version gets a new name, so the post keeps the film of its day.
