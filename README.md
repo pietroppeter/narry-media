@@ -10,6 +10,7 @@ compress, and git keeps every version of them.
 |---|---|---|
 | `band/` | the short films of the moving squares at the top of the home page | [the home page](https://pietroppeter.github.io/narry/) |
 | `telling_the_forum/` | films, GIFs and screenshots for the announcement on the Nim forum | [Telling the Nim forum](https://pietroppeter.github.io/narry/devlog/telling-the-forum/) |
+| `pull_requests/` | screenshots, before and after, named after the pull request's number | the descriptions of [narry's pull requests](https://github.com/pietroppeter/narry/pulls?q=is%3Apr) |
 
 A file is at `https://pietroppeter.github.io/narry-media/<folder>/<file>`. The programs that made the films are in narry, beside the
 pages: `tools/clips/` for the band, and the data folder of each post.
