@@ -9,6 +9,7 @@ compress, and git keeps every version of them.
 | Folder | What is in it | Shown on |
 |---|---|---|
 | `band/` | the short films of the moving squares at the top of the home page | [the home page](https://pietroppeter.github.io/narry/) |
+| `films/` | the two longer films with sound, at addresses that are easy to read and to share. The same files are in `telling_the_forum/videos/`, as `tiles-mountains.mp4` and `clay-mountains.mp4`, whose addresses were shared first: keep both | [Arrays as small tiles](https://pietroppeter.github.io/narry/devlog/arrays-as-small-tiles/), [Side quests in clay](https://pietroppeter.github.io/narry/devlog/side-quests-in-clay/) |
 | `telling_the_forum/` | films, GIFs and screenshots for the announcement on the Nim forum | [Telling the Nim forum](https://pietroppeter.github.io/narry/devlog/telling-the-forum/) |
 | `fresh_agents/` | two web pages that AI agents new to narry wrote with it on 1 January 2027, exactly as they left them: do not edit them | [Four agents who had never seen narry](https://pietroppeter.github.io/narry/devlog/four-agents-who-had-never-seen-narry/) |
 | `pull_requests/` | screenshots, before and after, named after the pull request's number | the descriptions of [narry's pull requests](https://github.com/pietroppeter/narry/pulls?q=is%3Apr) |
